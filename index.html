@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creditcoin & Spacecoin Developer Documentation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container flex items-center justify-between">
+            <div class="header__brand">
+                <h1 class="header__title">CTC & SPACE Docs</h1>
+                <span class="header__subtitle">Developer Documentation</span>
+            </div>
+            <div class="header__actions flex items-center gap-16">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search documentation..." class="search-input form-control">
+                </div>
+                <button id="themeToggle" class="btn btn--outline btn--sm">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="layout">
+        <!-- Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar__content">
+                <div class="nav-section">
+                    <div class="nav-item nav-item--parent" data-target="landing">
+                        <span>🏠 Overview</span>
+                    </div>
+                    <div class="nav-item nav-item--parent">
+                        <span>🔷 Creditcoin Network</span>
+                        <div class="nav-children">
+                            <div class="nav-item" data-target="creditcoin-overview">Overview</div>
+                            <div class="nav-item" data-target="creditcoin-setup">Getting Started</div>
+                            <div class="nav-item" data-target="creditcoin-evm">EVM Compatibility</div>
+                            <div class="nav-item" data-target="creditcoin-usc">USC Development</div>
+                            <div class="nav-item" data-target="creditcoin-examples">Code Examples</div>
+                        </div>
+                    </div>
+                    <div class="nav-item nav-item--parent">
+                        <span>🛰️ Spacecoin Network</span>
+                        <div class="nav-children">
+                            <div class="nav-item" data-target="spacecoin-overview">Overview</div>
+                            <div class="nav-item" data-target="spacecoin-depin">DePIN Architecture</div>
+                            <div class="nav-item" data-target="spacecoin-satellites">Satellite Network</div>
+                            <div class="nav-item" data-target="spacecoin-development">Development</div>
+                        </div>
+                    </div>
+                    <div class="nav-item nav-item--parent" data-target="cross-chain">
+                        <span>🌉 USC Cross-Chain</span>
+                    </div>
+                    <div class="nav-item nav-item--parent" data-target="developer-tools">
+                        <span>🛠️ Developer Tools</span>
+                    </div>
+                    <div class="nav-item nav-item--parent" data-target="tutorials">
+                        <span>📚 Tutorials</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content" id="mainContent">
+            <!-- Landing Page -->
+            <section id="landing" class="content-section active">
+                <div class="hero">
+                    <h1>Build the Future with Creditcoin & Spacecoin</h1>
+                    <p class="hero__subtitle">Comprehensive developer resources for building on revolutionary blockchain networks</p>
+                    <div class="hero__cards">
+                        <div class="feature-card" data-target="creditcoin-overview">
+                            <div class="feature-card__header">
+                                <h3>🔷 Creditcoin Network</h3>
+                                <span class="status status--success">Live on Mainnet</span>
+                            </div>
+                            <p>EVM-compatible Layer 1 blockchain with Universal Smart Contract innovation for cross-chain interoperability.</p>
+                            <ul class="feature-list">
+                                <li>✅ EVM Compatibility</li>
+                                <li>✅ Universal Smart Contracts</li>
+                                <li>✅ Cross-chain bridges</li>
+                                <li>✅ RWA integration</li>
+                            </ul>
+                        </div>
+                        <div class="feature-card" data-target="spacecoin-overview">
+                            <div class="feature-card__header">
+                                <h3>🛰️ Spacecoin Network</h3>
+                                <span class="status status--info">DePIN Pioneer</span>
+                            </div>
+                            <p>World's first satellite-based decentralized physical infrastructure network with global coverage.</p>
+                            <ul class="feature-list">
+                                <li>🛰️ Satellite connectivity</li>
+                                <li>🌍 Global coverage</li>
+                                <li>🔒 Censorship resistance</li>
+                                <li>⚡ DePIN architecture</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Creditcoin Overview -->
+            <section id="creditcoin-overview" class="content-section">
+                <h1>Creditcoin Network Overview</h1>
+                <div class="network-info">
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <strong>Type:</strong> Layer 1 EVM-Compatible Blockchain
+                        </div>
+                        <div class="info-item">
+                            <strong>Symbol:</strong> CTC
+                        </div>
+                        <div class="info-item">
+                            <strong>Status:</strong> <span class="status status--success">Live on Mainnet</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2>What is Creditcoin?</h2>
+                <p>Creditcoin transforms RWA protocol into an EVM-compatible layer 1 blockchain, laying foundations for Universal Smart Contract innovation. It provides native cross-chain interoperability and real-world asset integration capabilities.</p>
+                
+                <h2>Key Features</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <h3>EVM Compatibility</h3>
+                        <p>Full Ethereum Virtual Machine support for seamless smart contract deployment</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Universal Smart Contracts</h3>
+                        <p>Native access to multi-blockchain event data through standardized interface</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Cross-chain Interoperability</h3>
+                        <p>Built-in bridge infrastructure for seamless asset transfers</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>RWA Integration</h3>
+                        <p>Direct integration with real-world assets and lending protocols</p>
+                    </div>
+                </div>
+
+                <h2>Development Phases</h2>
+                <div class="phases">
+                    <div class="phase-item">
+                        <h3>Phase 1: EVM-Compatibility</h3>
+                        <span class="status status--success">Live on Mainnet</span>
+                        <p>Full EVM-compatible Layer 1 blockchain supporting Ethereum-style smart contracts</p>
+                    </div>
+                    <div class="phase-item">
+                        <h3>Phase 2: Universal Smart Contract</h3>
+                        <span class="status status--warning">Testnet Live</span>
+                        <p>Native access to multi-blockchain event data through standardized interface</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Creditcoin Setup -->
+            <section id="creditcoin-setup" class="content-section">
+                <h1>Getting Started with Creditcoin</h1>
+                
+                <h2>Network Configuration</h2>
+                <div class="network-configs">
+                    <div class="config-card">
+                        <h3>Mainnet</h3>
+                        <div class="config-details">
+                            <div class="config-item">
+                                <strong>Network Name:</strong> Creditcoin Mainnet
+                            </div>
+                            <div class="config-item">
+                                <strong>Chain ID:</strong> <code>0x4E</code> (78)
+                            </div>
+                            <div class="config-item">
+                                <strong>RPC URL:</strong> <code>https://rpc.creditcoin.org</code>
+                            </div>
+                            <div class="config-item">
+                                <strong>Explorer:</strong> <a href="https://explorer.creditcoin.org" target="_blank">https://explorer.creditcoin.org</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="config-card">
+                        <h3>Testnet</h3>
+                        <div class="config-details">
+                            <div class="config-item">
+                                <strong>Network Name:</strong> Creditcoin Testnet
+                            </div>
+                            <div class="config-item">
+                                <strong>Chain ID:</strong> <code>0x4D</code> (77)
+                            </div>
+                            <div class="config-item">
+                                <strong>RPC URL:</strong> <code>https://rpc.testnet.creditcoin.org</code>
+                            </div>
+                            <div class="config-item">
+                                <strong>Explorer:</strong> <a href="https://explorer.testnet.creditcoin.org" target="_blank">https://explorer.testnet.creditcoin.org</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2>MetaMask Setup</h2>
+                <div class="tutorial-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Install MetaMask</h3>
+                            <p>Download and install MetaMask browser extension from <a href="https://metamask.io" target="_blank">metamask.io</a></p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Add Creditcoin Network</h3>
+                            <p>Open MetaMask, click "Add network" and enter the network details above</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Get Testnet CTC</h3>
+                            <p>For testnet development, request CTC tokens from the faucet</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Creditcoin EVM -->
+            <section id="creditcoin-evm" class="content-section">
+                <h1>EVM Compatibility</h1>
+                <p>Creditcoin is fully compatible with the Ethereum Virtual Machine, allowing you to deploy existing Ethereum smart contracts without modifications.</p>
+                
+                <h2>Supported Development Tools</h2>
+                <div class="tools-grid">
+                    <div class="tool-item">
+                        <h3>Hardhat</h3>
+                        <p>Ethereum development environment for Creditcoin</p>
+                        <div class="code-block">
+                            <pre><code class="language-bash">npm install --save-dev hardhat</code></pre>
+                            <button class="copy-btn" data-copy="npm install --save-dev hardhat">Copy</button>
+                        </div>
+                    </div>
+                    <div class="tool-item">
+                        <h3>Remix IDE</h3>
+                        <p>Browser-based Solidity development</p>
+                        <a href="https://remix.ethereum.org" target="_blank" class="btn btn--primary">Open Remix</a>
+                    </div>
+                    <div class="tool-item">
+                        <h3>MetaMask</h3>
+                        <p>Browser extension wallet for EVM chains</p>
+                        <a href="https://metamask.io" target="_blank" class="btn btn--primary">Get MetaMask</a>
+                    </div>
+                </div>
+
+                <h2>Basic Smart Contract Deployment</h2>
+                <div class="code-example">
+                    <h3>Example: Simple Storage Contract</h3>
+                    <div class="code-block">
+                        <pre><code class="language-solidity">// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.0;
+
+contract SimpleStorage {
+    uint256 private storedData;
+    
+    event DataStored(uint256 indexed value, address indexed sender);
+    
+    function set(uint256 x) public {
+        storedData = x;
+        emit DataStored(x, msg.sender);
+    }
+    
+    function get() public view returns (uint256) {
+        return storedData;
+    }
+}</code></pre>
+                        <button class="copy-btn" data-copy="// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.0;
+
+contract SimpleStorage {
+    uint256 private storedData;
+    
+    event DataStored(uint256 indexed value, address indexed sender);
+    
+    function set(uint256 x) public {
+        storedData = x;
+        emit DataStored(x, msg.sender);
+    }
+    
+    function get() public view returns (uint256) {
+        return storedData;
+    }
+}">Copy</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Creditcoin USC -->
+            <section id="creditcoin-usc" class="content-section">
+                <h1>Universal Smart Contract Development</h1>
+                <p>Universal Smart Contracts (USC) enable native access to multi-blockchain event data through a standardized interface, revolutionizing cross-chain development.</p>
+                
+                <h2>USC Architecture</h2>
+                <p>USC provides a unified way to query blockchain events across multiple networks without complex bridge infrastructure.</p>
+                
+                <h2>USC Core Contract</h2>
+                <div class="code-example">
+                    <div class="code-block">
+                        <pre><code class="language-solidity">// SPDX-License-Identifier: GPL-3.0
+pragma solidity ^0.8.0;
+
+import "@gluwa/creditcoin-public-prover/contracts/sol/Types.sol";
+import {ICreditcoinPublicProver} from "@gluwa/creditcoin-public-prover/contracts/sol/Prover.sol";
+
+abstract contract UniversalSmartContract_Core {
+    bytes32 private constant USCStorageLocation = 0x6873a84df95308b16f5c8aa284ac06f406edc8315b9626bdacc9b42f5ee1d200;
+
+    struct USCStorage {
+        mapping(address => mapping(bytes32 => bool)) usedQueryId;
+    }
+
+    function _getUSCStorage() internal pure returns (USCStorage storage $) {
+        assembly {
+            $.slot := USCStorageLocation
+        }
+    }
+
+    function isQueryUsed(address user, bytes32 queryId) public view returns (bool) {
+        return _getUSCStorage().usedQueryId[user][queryId];
+    }
+
+    function _processOracleResults(
+        address proverContractAddr,
+        bytes32 queryId
+    ) internal returns(
+        bytes32 functionSignature,
+        ResultSegment[] memory eventSegments
+    ) {
+        // Implementation details for processing oracle results
+        ICreditcoinPublicProver prover = ICreditcoinPublicProver(proverContractAddr);
+        
+        // Query blockchain events across multiple networks
+        (functionSignature, eventSegments) = prover.getResults(queryId);
+        
+        // Mark query as used
+        _getUSCStorage().usedQueryId[msg.sender][queryId] = true;
+        
+        return (functionSignature, eventSegments);
+    }
+}</code></pre>
+                        <button class="copy-btn" data-copy="// SPDX-License-Identifier: GPL-3.0
+pragma solidity ^0.8.0;
+
+import '@gluwa/creditcoin-public-prover/contracts/sol/Types.sol';
+import {ICreditcoinPublicProver} from '@gluwa/creditcoin-public-prover/contracts/sol/Prover.sol';
+
+abstract contract UniversalSmartContract_Core {
+    bytes32 private constant USCStorageLocation = 0x6873a84df95308b16f5c8aa284ac06f406edc8315b9626bdacc9b42f5ee1d200;
+
+    struct USCStorage {
+        mapping(address => mapping(bytes32 => bool)) usedQueryId;
+    }
+
+    function _getUSCStorage() internal pure returns (USCStorage storage $) {
+        assembly {
+            $.slot := USCStorageLocation
+        }
+    }
+
+    function isQueryUsed(address user, bytes32 queryId) public view returns (bool) {
+        return _getUSCStorage().usedQueryId[user][queryId];
+    }
+
+    function _processOracleResults(
+        address proverContractAddr,
+        bytes32 queryId
+    ) internal returns(
+        bytes32 functionSignature,
+        ResultSegment[] memory eventSegments
+    ) {
+        // Implementation details for processing oracle results
+        ICreditcoinPublicProver prover = ICreditcoinPublicProver(proverContractAddr);
+        
+        // Query blockchain events across multiple networks
+        (functionSignature, eventSegments) = prover.getResults(queryId);
+        
+        // Mark query as used
+        _getUSCStorage().usedQueryId[msg.sender][queryId] = true;
+        
+        return (functionSignature, eventSegments);
+    }
+}">Copy</button>
+                    </div>
+                </div>
+                
+                <h2>Key Benefits</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <h3>🔗 Cross-chain Queries</h3>
+                        <p>Query events from multiple blockchains natively</p>
+                    </div>
+                    <div class="benefit-item">
+                        <h3>🛡️ Security</h3>
+                        <p>Built-in query validation and replay protection</p>
+                    </div>
+                    <div class="benefit-item">
+                        <h3>⚡ Performance</h3>
+                        <p>Optimized for high-throughput cross-chain operations</p>
+                    </div>
+                    <div class="benefit-item">
+                        <h3>🔧 Developer Friendly</h3>
+                        <p>Standard Solidity interface with familiar patterns</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Creditcoin Examples -->
+            <section id="creditcoin-examples" class="content-section">
+                <h1>Code Examples</h1>
+                
+                <h2>Cross-chain Bridge Contract</h2>
+                <div class="code-example">
+                    <div class="code-block">
+                        <pre><code class="language-solidity">// Cross-chain bridge example
+pragma solidity ^0.8.0;
+
+import "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
+
+contract CrossChainBridge {
+    using SafeERC20 for IERC20;
+    
+    mapping(address => bool) public whitelistedTokens;
+    mapping(address => uint256) public minAmounts;
+    mapping(address => uint256) public maxAmounts;
+    
+    event Bridge(address indexed token, uint256 amount, address indexed user);
+    
+    function bridge(IERC20 _tokenAddress, uint256 _amount) public {
+        require(whitelistedTokens[address(_tokenAddress)], "Token not whitelisted");
+        require(_amount >= minAmounts[address(_tokenAddress)], "Amount too small");
+        require(_amount <= maxAmounts[address(_tokenAddress)], "Amount too large");
+        
+        _tokenAddress.safeTransferFrom(msg.sender, address(this), _amount);
+        emit Bridge(address(_tokenAddress), _amount, msg.sender);
+    }
+    
+    function whitelistToken(address token, uint256 minAmount, uint256 maxAmount) external {
+        whitelistedTokens[token] = true;
+        minAmounts[token] = minAmount;
+        maxAmounts[token] = maxAmount;
+    }
+}</code></pre>
+                        <button class="copy-btn" data-copy="// Cross-chain bridge example
+pragma solidity ^0.8.0;
+
+import '@openzeppelin/contracts/token/ERC20/IERC20.sol';
+import '@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol';
+
+contract CrossChainBridge {
+    using SafeERC20 for IERC20;
+    
+    mapping(address => bool) public whitelistedTokens;
+    mapping(address => uint256) public minAmounts;
+    mapping(address => uint256) public maxAmounts;
+    
+    event Bridge(address indexed token, uint256 amount, address indexed user);
+    
+    function bridge(IERC20 _tokenAddress, uint256 _amount) public {
+        require(whitelistedTokens[address(_tokenAddress)], 'Token not whitelisted');
+        require(_amount >= minAmounts[address(_tokenAddress)], 'Amount too small');
+        require(_amount <= maxAmounts[address(_tokenAddress)], 'Amount too large');
+        
+        _tokenAddress.safeTransferFrom(msg.sender, address(this), _amount);
+        emit Bridge(address(_tokenAddress), _amount, msg.sender);
+    }
+    
+    function whitelistToken(address token, uint256 minAmount, uint256 maxAmount) external {
+        whitelistedTokens[token] = true;
+        minAmounts[token] = minAmount;
+        maxAmounts[token] = maxAmount;
+    }
+}">Copy</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Spacecoin Overview -->
+            <section id="spacecoin-overview" class="content-section">
+                <h1>Spacecoin Network Overview</h1>
+                <div class="network-info">
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <strong>Type:</strong> Satellite-based DePIN Network
+                        </div>
+                        <div class="info-item">
+                            <strong>Symbol:</strong> SPACE
+                        </div>
+                        <div class="info-item">
+                            <strong>Consensus:</strong> 50% PoW / 50% PoS
+                        </div>
+                        <div class="info-item">
+                            <strong>Block Time:</strong> 30 seconds
+                        </div>
+                    </div>
+                </div>
+                
+                <h2>What is Spacecoin?</h2>
+                <p>Spacecoin is the world's first decentralized physical infrastructure network powered by blockchain-enabled LEO satellites. It provides global internet connectivity through a decentralized satellite constellation.</p>
+                
+                <h2>Key Features</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <h3>🛰️ Satellite-based Internet</h3>
+                        <p>Global connectivity through Low Earth Orbit satellites</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>🏗️ DePIN Architecture</h3>
+                        <p>Decentralized physical infrastructure with token incentives</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>🌍 Global Coverage</h3>
+                        <p>Worldwide internet access without traditional ISPs</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>🔒 Censorship Resistance</h3>
+                        <p>Decentralized network immune to centralized control</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Spacecoin DePIN -->
+            <section id="spacecoin-depin" class="content-section">
+                <h1>DePIN Architecture</h1>
+                <p>Spacecoin utilizes Decentralized Physical Infrastructure Networks (DePIN) to create a truly distributed satellite internet service.</p>
+                
+                <h2>How DePIN Works</h2>
+                <div class="depin-flow">
+                    <div class="flow-step">
+                        <div class="step-number">1</div>
+                        <h3>Satellite Deployment</h3>
+                        <p>LEO satellites are deployed and registered on the blockchain</p>
+                    </div>
+                    <div class="flow-step">
+                        <div class="step-number">2</div>
+                        <h3>Node Participation</h3>
+                        <p>Ground stations and nodes provide connectivity services</p>
+                    </div>
+                    <div class="flow-step">
+                        <div class="step-number">3</div>
+                        <h3>Token Rewards</h3>
+                        <p>Participants earn SPACE tokens for providing infrastructure</p>
+                    </div>
+                    <div class="flow-step">
+                        <div class="step-number">4</div>
+                        <h3>Network Growth</h3>
+                        <p>Rewards incentivize expansion of satellite coverage</p>
+                    </div>
+                </div>
+                
+                <h2>DePIN Node Example</h2>
+                <div class="code-example">
+                    <div class="code-block">
+                        <pre><code class="language-javascript">// Example DePIN node implementation
+class SpacecoinNode {
+  constructor(config) {
+    this.satelliteId = config.satelliteId;
+    this.networkId = config.networkId;
+    this.rewards = new RewardManager();
+  }
+  
+  async connectToSatellite() {
+    // Establish connection to satellite network
+    const connection = await SatelliteNetwork.connect(this.satelliteId);
+    return connection;
+  }
+  
+  async processData(data) {
+    // Process satellite data and earn rewards
+    const processedData = this.validateAndProcess(data);
+    await this.rewards.claimReward(processedData.quality);
+    return processedData;
+  }
+  
+  validateAndProcess(data) {
+    // Validate incoming satellite data
+    const isValid = this.validateSignature(data);
+    
+    if (isValid) {
+      return {
+        data: data.payload,
+        quality: this.calculateQuality(data),
+        timestamp: Date.now()
+      };
+    }
+    
+    throw new Error('Invalid data signature');
+  }
+}</code></pre>
+                        <button class="copy-btn" data-copy="// Example DePIN node implementation
+class SpacecoinNode {
+  constructor(config) {
+    this.satelliteId = config.satelliteId;
+    this.networkId = config.networkId;
+    this.rewards = new RewardManager();
+  }
+  
+  async connectToSatellite() {
+    // Establish connection to satellite network
+    const connection = await SatelliteNetwork.connect(this.satelliteId);
+    return connection;
+  }
+  
+  async processData(data) {
+    // Process satellite data and earn rewards
+    const processedData = this.validateAndProcess(data);
+    await this.rewards.claimReward(processedData.quality);
+    return processedData;
+  }
+  
+  validateAndProcess(data) {
+    // Validate incoming satellite data
+    const isValid = this.validateSignature(data);
+    
+    if (isValid) {
+      return {
+        data: data.payload,
+        quality: this.calculateQuality(data),
+        timestamp: Date.now()
+      };
+    }
+    
+    throw new Error('Invalid data signature');
+  }
+}">Copy</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Spacecoin Satellites -->
+            <section id="spacecoin-satellites" class="content-section">
+                <h1>Satellite Network</h1>
+                
+                <h2>Current Satellites</h2>
+                <div class="satellites-grid">
+                    <div class="satellite-card">
+                        <h3>CTC-0</h3>
+                        <span class="status status--success">Launched December 2024</span>
+                        <p>First demonstration satellite, successfully transmitted blockchain data via space. This pioneering mission proved the viability of blockchain-enabled satellite communication.</p>
+                        <div class="satellite-stats">
+                            <div class="stat-item">
+                                <strong>Status:</strong> Operational
+                            </div>
+                            <div class="stat-item">
+                                <strong>Coverage:</strong> Global
+                            </div>
+                            <div class="stat-item">
+                                <strong>Data Transmission:</strong> Active
+                            </div>
+                        </div>
+                    </div>
+                    <div class="satellite-card">
+                        <h3>CTC-1 Cluster</h3>
+                        <span class="status status--warning">Planned Q4 2025</span>
+                        <p>Three additional satellites to enhance coverage and bandwidth. This cluster will significantly improve network reliability and capacity.</p>
+                        <div class="satellite-stats">
+                            <div class="stat-item">
+                                <strong>Count:</strong> 3 Satellites
+                            </div>
+                            <div class="stat-item">
+                                <strong>Purpose:</strong> Enhanced Coverage
+                            </div>
+                            <div class="stat-item">
+                                <strong>Launch Window:</strong> Q4 2025
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2>Technical Specifications</h2>
+                <div class="tech-specs">
+                    <div class="spec-item">
+                        <h3>Orbit Type</h3>
+                        <p>Low Earth Orbit (LEO) - 500-1200 km altitude</p>
+                    </div>
+                    <div class="spec-item">
+                        <h3>Communication Protocol</h3>
+                        <p>Blockchain-enabled data transmission with cryptographic verification</p>
+                    </div>
+                    <div class="spec-item">
+                        <h3>Coverage</h3>
+                        <p>Global coverage with redundant satellite paths</p>
+                    </div>
+                    <div class="spec-item">
+                        <h3>Latency</h3>
+                        <p>Low latency communication optimized for real-time applications</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Spacecoin Development -->
+            <section id="spacecoin-development" class="content-section">
+                <h1>Spacecoin Development</h1>
+                
+                <h2>Development Tools</h2>
+                <div class="tools-grid">
+                    <div class="tool-item">
+                        <h3>Spacecoin-QT</h3>
+                        <p>Full node wallet for Spacecoin network</p>
+                        <span class="status status--info">Desktop Wallet</span>
+                    </div>
+                    <div class="tool-item">
+                        <h3>Komodo SDK</h3>
+                        <p>Tools for building on Komodo-based chains</p>
+                        <span class="status status--info">Development Kit</span>
+                    </div>
+                </div>
+                
+                <h2>Network Configuration</h2>
+                <div class="config-card">
+                    <h3>Spacecoin Mainnet</h3>
+                    <div class="config-details">
+                        <div class="config-item">
+                            <strong>Network Name:</strong> Spacecoin Network
+                        </div>
+                        <div class="config-item">
+                            <strong>Type:</strong> Komodo Smart Chain
+                        </div>
+                        <div class="config-item">
+                            <strong>Block Time:</strong> 30 seconds
+                        </div>
+                        <div class="config-item">
+                            <strong>Consensus:</strong> 50% PoW / 50% PoS
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cross-chain Development -->
+            <section id="cross-chain" class="content-section">
+                <h1>USC Cross-Chain Development</h1>
+                <p>Universal Smart Contracts enable seamless cross-chain interactions between Creditcoin, Spacecoin, and other blockchain networks.</p>
+                
+                <h2>Cross-Chain Patterns</h2>
+                <div class="patterns-grid">
+                    <div class="pattern-item">
+                        <h3>🔗 Event Listening</h3>
+                        <p>Monitor events across multiple blockchains in real-time</p>
+                    </div>
+                    <div class="pattern-item">
+                        <h3>💱 Token Bridging</h3>
+                        <p>Transfer tokens between networks with USC validation</p>
+                    </div>
+                    <div class="pattern-item">
+                        <h3>📊 Data Aggregation</h3>
+                        <p>Collect and process data from multiple sources</p>
+                    </div>
+                    <div class="pattern-item">
+                        <h3>🤝 Cross-Chain Governance</h3>
+                        <p>Coordinate governance decisions across networks</p>
+                    </div>
+                </div>
+                
+                <h2>Implementation Best Practices</h2>
+                <div class="best-practices">
+                    <div class="practice-item">
+                        <h3>✅ Query Validation</h3>
+                        <p>Always validate query results and implement replay protection</p>
+                    </div>
+                    <div class="practice-item">
+                        <h3>⚡ Gas Optimization</h3>
+                        <p>Optimize cross-chain queries for minimal gas consumption</p>
+                    </div>
+                    <div class="practice-item">
+                        <h3>🛡️ Error Handling</h3>
+                        <p>Implement robust error handling for network failures</p>
+                    </div>
+                    <div class="practice-item">
+                        <h3>🔄 Retry Logic</h3>
+                        <p>Add retry mechanisms for failed cross-chain operations</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Developer Tools -->
+            <section id="developer-tools" class="content-section">
+                <h1>Developer Tools & Resources</h1>
+                
+                <h2>Creditcoin Tools</h2>
+                <div class="tools-section">
+                    <div class="tool-card">
+                        <h3>Hardhat</h3>
+                        <p>Ethereum development environment for Creditcoin</p>
+                        <div class="tool-meta">
+                            <span class="tool-type">Development Framework</span>
+                        </div>
+                        <div class="code-block">
+                            <pre><code class="language-bash">npm install --save-dev hardhat</code></pre>
+                            <button class="copy-btn" data-copy="npm install --save-dev hardhat">Copy</button>
+                        </div>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <h3>Remix IDE</h3>
+                        <p>Browser-based Solidity development</p>
+                        <div class="tool-meta">
+                            <span class="tool-type">Online IDE</span>
+                        </div>
+                        <a href="https://remix.ethereum.org" target="_blank" class="btn btn--primary">Open Remix</a>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <h3>MetaMask</h3>
+                        <p>Browser extension wallet for EVM chains</p>
+                        <div class="tool-meta">
+                            <span class="tool-type">Wallet</span>
+                        </div>
+                        <a href="https://metamask.io" target="_blank" class="btn btn--primary">Get MetaMask</a>
+                    </div>
+                </div>
+                
+                <h2>Spacecoin Tools</h2>
+                <div class="tools-section">
+                    <div class="tool-card">
+                        <h3>Spacecoin-QT</h3>
+                        <p>Full node wallet for Spacecoin network</p>
+                        <div class="tool-meta">
+                            <span class="tool-type">Desktop Wallet</span>
+                        </div>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <h3>Komodo SDK</h3>
+                        <p>Tools for building on Komodo-based chains</p>
+                        <div class="tool-meta">
+                            <span class="tool-type">Development Kit</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tutorials -->
+            <section id="tutorials" class="content-section">
+                <h1>Tutorials & Guides</h1>
+                
+                <h2>Creditcoin Tutorials</h2>
+                <div class="tutorials-grid">
+                    <div class="tutorial-card">
+                        <div class="tutorial-header">
+                            <h3>Setting Up Development Environment</h3>
+                            <div class="tutorial-meta">
+                                <span class="difficulty beginner">Beginner</span>
+                                <span class="duration">15 min</span>
+                            </div>
+                        </div>
+                        <ul class="tutorial-steps-preview">
+                            <li>Install MetaMask wallet</li>
+                            <li>Configure Creditcoin network</li>
+                            <li>Fund wallet with testnet CTC</li>
+                            <li>Set up development tools</li>
+                        </ul>
+                        <div class="tutorial-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">Not started</span>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-card">
+                        <div class="tutorial-header">
+                            <h3>Deploying Your First Smart Contract</h3>
+                            <div class="tutorial-meta">
+                                <span class="difficulty intermediate">Intermediate</span>
+                                <span class="duration">30 min</span>
+                            </div>
+                        </div>
+                        <ul class="tutorial-steps-preview">
+                            <li>Write basic Solidity contract</li>
+                            <li>Compile using Hardhat</li>
+                            <li>Deploy to Creditcoin testnet</li>
+                            <li>Verify contract on explorer</li>
+                        </ul>
+                        <div class="tutorial-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">Not started</span>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-card">
+                        <div class="tutorial-header">
+                            <h3>Building with Universal Smart Contracts</h3>
+                            <div class="tutorial-meta">
+                                <span class="difficulty advanced">Advanced</span>
+                                <span class="duration">60 min</span>
+                            </div>
+                        </div>
+                        <ul class="tutorial-steps-preview">
+                            <li>Understand USC architecture</li>
+                            <li>Implement cross-chain queries</li>
+                            <li>Handle oracle responses</li>
+                            <li>Deploy cross-chain application</li>
+                        </ul>
+                        <div class="tutorial-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">Not started</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2>Spacecoin Tutorials</h2>
+                <div class="tutorials-grid">
+                    <div class="tutorial-card">
+                        <div class="tutorial-header">
+                            <h3>Understanding Spacecoin Architecture</h3>
+                            <div class="tutorial-meta">
+                                <span class="difficulty beginner">Beginner</span>
+                                <span class="duration">20 min</span>
+                            </div>
+                        </div>
+                        <ul class="tutorial-steps-preview">
+                            <li>Learn about DePIN concepts</li>
+                            <li>Explore satellite network</li>
+                            <li>Understand tokenomics</li>
+                            <li>Review use cases</li>
+                        </ul>
+                        <div class="tutorial-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">Not started</span>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-card">
+                        <div class="tutorial-header">
+                            <h3>Developing DePIN Applications</h3>
+                            <div class="tutorial-meta">
+                                <span class="difficulty advanced">Advanced</span>
+                                <span class="duration">45 min</span>
+                            </div>
+                        </div>
+                        <ul class="tutorial-steps-preview">
+                            <li>Set up development environment</li>
+                            <li>Create satellite data integration</li>
+                            <li>Implement reward mechanisms</li>
+                            <li>Test network connectivity</li>
+                        </ul>
+                        <div class="tutorial-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">Not started</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
